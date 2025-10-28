@@ -1,0 +1,9 @@
+# Node modules (if you add them later)
+node_modules/
+
+# Environment files
+.env
+.env.local
+
+# Local development files
+*.log
